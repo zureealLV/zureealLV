@@ -25,8 +25,8 @@
 <table>
 <tr>
 <td align="center" width="150">⚡ <b>PP</b><br/>5,904.21</td>
-<td align="center" width="150">🌐 <b>Global</b><br/>#71,089</td>
-<td align="center" width="150">🇸🇬 <b>Country</b><br/>#897</td>
+<td align="center" width="150">🌐 <b>Global</b><br/>#71,122</td>
+<td align="center" width="150">🇸🇬 <b>Country</b><br/>#898</td>
 <td align="center" width="150">🎯 <b>Accuracy</b><br/>96.8019%</td>
 </tr>
 <tr>
