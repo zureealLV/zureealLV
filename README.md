@@ -24,20 +24,20 @@
 
 <table>
 <tr>
-<td align="center" width="150">⚡ <b>PP</b><br/>5,904.21</td>
-<td align="center" width="150">🌐 <b>Global</b><br/>#71,193</td>
-<td align="center" width="150">🇸🇬 <b>Country</b><br/>#900</td>
-<td align="center" width="150">🎯 <b>Accuracy</b><br/>96.8019%</td>
+<td align="center" width="150">⚡ <b>PP</b><br/>5,911.66</td>
+<td align="center" width="150">🌐 <b>Global</b><br/>#70,980</td>
+<td align="center" width="150">🇸🇬 <b>Country</b><br/>#897</td>
+<td align="center" width="150">🎯 <b>Accuracy</b><br/>96.7992%</td>
 </tr>
 <tr>
-<td align="center" width="150">🎮 <b>Play Count</b><br/>28,829</td>
-<td align="center" width="150">⭐ <b>Level</b><br/>100.42</td>
+<td align="center" width="150">🎮 <b>Play Count</b><br/>28,992</td>
+<td align="center" width="150">⭐ <b>Level</b><br/>100.43</td>
 <td align="center" width="150">🔥 <b>Max Combo</b><br/>1,675×</td>
-<td align="center" width="150">🏅 <b>SS / S / A</b><br/>2 / 113 / 1,426</td>
+<td align="center" width="150">🏅 <b>SS / S / A</b><br/>2 / 113 / 1,436</td>
 </tr>
 </table>
 
-<sub>Total score: <b>69.60B</b> · Play time: <b>534h</b> · Total hits: <b>7.12M</b> · Synced: <b>2026-12-18 UTC+8</b></sub>
+<sub>Total score: <b>70.24B</b> · Play time: <b>537h</b> · Total hits: <b>7.17M</b> · Synced: <b>2026-12-19 UTC+8</b></sub>
 
 </div>
 <!-- OSU_STATS_END -->
