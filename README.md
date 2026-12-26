@@ -25,7 +25,7 @@
 <table>
 <tr>
 <td align="center" width="150">⚡ <b>PP</b><br/>5,912.87</td>
-<td align="center" width="150">🌐 <b>Global</b><br/>#71,157</td>
+<td align="center" width="150">🌐 <b>Global</b><br/>#71,192</td>
 <td align="center" width="150">🇸🇬 <b>Country</b><br/>#898</td>
 <td align="center" width="150">🎯 <b>Accuracy</b><br/>96.7863%</td>
 </tr>
@@ -37,7 +37,7 @@
 </tr>
 </table>
 
-<sub>Total score: <b>70.70B</b> · Play time: <b>539h</b> · Total hits: <b>7.21M</b> · Synced: <b>2026-12-25 UTC+8</b></sub>
+<sub>Total score: <b>70.70B</b> · Play time: <b>539h</b> · Total hits: <b>7.21M</b> · Synced: <b>2026-12-26 UTC+8</b></sub>
 
 </div>
 <!-- OSU_STATS_END -->
